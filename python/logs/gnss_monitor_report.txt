@@ -1,0 +1,21 @@
+========== GNSS MONITOR REPORT ==========
+Generated: 2026-11-19T21:40:49.235024+00:00
+
+
+--- Latest GNSS Condition ---
+Satellites: 12
+HDOP: 0.61
+Fix quality: 2
+Fix status: DGPS
+Current geometry condition: ACCEPTABLE
+
+--- Monitoring Summary ---
+Total measurements: 221
+Low satellite warnings: 0
+High HDOP warnings: 0
+
+--- Fix Quality Counts ---
+Quality 1: 1
+Quality 2: 220
+
+=========================================

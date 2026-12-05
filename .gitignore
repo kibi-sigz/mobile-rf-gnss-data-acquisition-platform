@@ -1,14 +1,4 @@
-# Python virtual environment
 .venv/
-
-# Python cache
 __pycache__/
 *.pyc
-
-# Local logs and raw data
-logs/
-data/raw/
-data/*.csv
-
-# Local secrets
-.env
+*.log
