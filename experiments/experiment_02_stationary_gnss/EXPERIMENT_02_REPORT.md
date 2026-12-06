@@ -104,15 +104,15 @@ The mean latitude and longitude were calculated from the 600 recorded GNSS obser
 
 The mean latitude is:
 
-\[
+$$
 \bar{\phi}=\frac{1}{N}\sum_{i=1}^{N}\phi_i
-\]
+$$
 
 The mean longitude is:
 
-\[
+$$
 \bar{\lambda}=\frac{1}{N}\sum_{i=1}^{N}\lambda_i
-\]
+$$
 
 Where:
 
@@ -133,15 +133,15 @@ For a small geographic area, the local tangent-plane approximation is:
 
 North displacement:
 
-\[
+$$
 N_i=R(\phi_i-\bar{\phi})
-\]
+$$
 
 East displacement:
 
-\[
+$$
 E_i=R\cos(\bar{\phi})(\lambda_i-\bar{\lambda})
-\]
+$$
 
 Where:
 
@@ -156,9 +156,9 @@ This approximation is suitable for the small distances involved in this stationa
 
 The horizontal distance of each position estimate from the mean position was calculated using:
 
-\[
+$$
 D_i=\sqrt{N_i^2+E_i^2}
-\]
+$$
 
 This provides a measure of the horizontal spread of the recorded position estimates.
 
@@ -166,15 +166,15 @@ This provides a measure of the horizontal spread of the recorded position estima
 
 The mean horizontal distance from the mean position is:
 
-\[
+$$
 \bar{D}=\frac{1}{N}\sum_{i=1}^{N}D_i
-\]
+$$
 
 The maximum horizontal distance is:
 
-\[
+$$
 D_{\max}=\max(D_i)
-\]
+$$
 
 North and east standard deviations were also calculated to characterize the spread along each horizontal axis.
 
@@ -184,9 +184,9 @@ These quantities describe the dispersion of the recorded estimates. They do not 
 
 A linear model was fitted separately to the north and east displacement time series:
 
-\[
+$$
 x(t)=at+b
-\]
+$$
 
 Where:
 
@@ -203,11 +203,11 @@ Autocorrelation measures the relationship between observations separated by a ti
 
 For a mean-centred displacement series \(x_t\), the autocorrelation estimate used was:
 
-\[
+$$
 R(k)=
 \frac{\sum_{t=k}^{N-1}x_t x_{t-k}}
 {\sum_{t=0}^{N-1}x_t^2}
-\]
+$$
 
 Where:
 
@@ -232,9 +232,9 @@ Before applying the FFT:
 
 The frequency resolution is:
 
-\[
+$$
 \Delta f=\frac{f_s}{N}
-\]
+$$
 
 Where:
 
@@ -243,32 +243,32 @@ Where:
 
 For this experiment:
 
-\[
+$$
 f_s=1\text{ Hz}
-\]
+$$
 
-\[
+$$
 N=600
-\]
+$$
 
 Therefore:
 
-\[
+$$
 \Delta f=\frac{1}{600}
 =0.001667\text{ Hz}
-\]
+$$
 
 The Nyquist frequency is:
 
-\[
+$$
 f_N=\frac{f_s}{2}=0.5\text{ Hz}
-\]
+$$
 
 The period corresponding to a non-zero frequency is:
 
-\[
+$$
 T=\frac{1}{f}
-\]
+$$
 
 The resulting amplitude spectrum describes the frequency content of the detrended position variations. It does not by itself identify the physical cause of those variations.
 
