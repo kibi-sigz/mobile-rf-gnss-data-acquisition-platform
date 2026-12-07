@@ -59,7 +59,7 @@ The Raspberry Pi operates headlessly and can be accessed remotely over SSH. An U
 |          +---------+---------+                 |
 |          |                   |                 |
 |          v                   v                 |
-|       RTL-SDR             GNSS Data             |
+|       RTL-SDR             GNSS Data            |
 |          |                   |                 |
 |          v                   v                 |
 |       RF Data            Position / Time       |
